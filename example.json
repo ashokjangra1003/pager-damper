@@ -1,0 +1,12 @@
+{
+  "healthy": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+  ],
+  "fail": 2,
+  "recover": 2
+}
